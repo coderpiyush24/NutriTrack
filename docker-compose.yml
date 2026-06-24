@@ -1,0 +1,28 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:////app/data/nutritrack.db
+      - CHROMA_PERSIST_PATH=/app/chroma_db
+    volumes:
+      - chroma_data:/app/chroma_db
+      - sqlite_data:/app/data
+
+  ingest:
+    build: .
+    command: ["python", "scripts/ingest_usda.py"]
+    env_file:
+      - .env
+    environment:
+      - CHROMA_PERSIST_PATH=/app/chroma_db
+    volumes:
+      - chroma_data:/app/chroma_db
+    profiles: ["tools"]
+
+volumes:
+  chroma_data:
+  sqlite_data:

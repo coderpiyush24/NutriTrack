@@ -1,0 +1,142 @@
+[
+  {
+    "food_name": "boiled egg",
+    "description": "egg, whole, boiled",
+    "basis_quantity": 1,
+    "basis_unit": "piece",
+    "calories": 78,
+    "protein_g": 6.3,
+    "fat_g": 5.3,
+    "carbs_g": 0.6
+  },
+  {
+    "food_name": "egg white",
+    "description": "egg white, raw or cooked",
+    "basis_quantity": 1,
+    "basis_unit": "piece",
+    "calories": 17,
+    "protein_g": 3.6,
+    "fat_g": 0.1,
+    "carbs_g": 0.2
+  },
+  {
+    "food_name": "rolled oats",
+    "description": "oats, cooked, plain",
+    "basis_quantity": 1,
+    "basis_unit": "cup",
+    "calories": 154,
+    "protein_g": 6,
+    "fat_g": 3,
+    "carbs_g": 27
+  },
+  {
+    "food_name": "whole milk",
+    "description": "milk, whole, 3.25% fat",
+    "basis_quantity": 100,
+    "basis_unit": "ml",
+    "calories": 64,
+    "protein_g": 3.3,
+    "fat_g": 3.6,
+    "carbs_g": 4.8
+  },
+  {
+    "food_name": "dal",
+    "description": "lentil curry, cooked, medium portion",
+    "basis_quantity": 1,
+    "basis_unit": "bowl",
+    "calories": 180,
+    "protein_g": 9,
+    "fat_g": 5,
+    "carbs_g": 24
+  },
+  {
+    "food_name": "rice",
+    "description": "white rice, cooked, medium portion",
+    "basis_quantity": 1,
+    "basis_unit": "bowl",
+    "calories": 200,
+    "protein_g": 4,
+    "fat_g": 0.5,
+    "carbs_g": 45
+  },
+  {
+    "food_name": "whey protein",
+    "description": "whey protein powder, one scoop",
+    "basis_quantity": 1,
+    "basis_unit": "scoop",
+    "calories": 120,
+    "protein_g": 24,
+    "fat_g": 1.5,
+    "carbs_g": 3
+  },
+  {
+    "food_name": "black coffee",
+    "description": "coffee, brewed, black, no sugar",
+    "basis_quantity": 1,
+    "basis_unit": "cup",
+    "calories": 2,
+    "protein_g": 0.3,
+    "fat_g": 0,
+    "carbs_g": 0
+  },
+  {
+    "food_name": "banana",
+    "description": "banana, raw, medium",
+    "basis_quantity": 1,
+    "basis_unit": "piece",
+    "calories": 105,
+    "protein_g": 1.3,
+    "fat_g": 0.4,
+    "carbs_g": 27
+  },
+  {
+    "food_name": "whole wheat bread",
+    "description": "bread, whole wheat, one slice",
+    "basis_quantity": 1,
+    "basis_unit": "slice",
+    "calories": 81,
+    "protein_g": 4,
+    "fat_g": 1.1,
+    "carbs_g": 14
+  },
+  {
+    "food_name": "spinach",
+    "description": "spinach, cooked",
+    "basis_quantity": 1,
+    "basis_unit": "cup",
+    "calories": 41,
+    "protein_g": 5.3,
+    "fat_g": 0.5,
+    "carbs_g": 6.8
+  },
+  {
+    "food_name": "big mac",
+    "description": "mcdonald's big mac sandwich",
+    "basis_quantity": 1,
+    "basis_unit": "piece",
+    "calories": 563,
+    "protein_g": 26,
+    "fat_g": 33,
+    "carbs_g": 45
+  },
+  {
+    "food_name": "french fries",
+    "description": "mcdonald's french fries, medium serving",
+    "basis_quantity": 1,
+    "basis_unit": "piece",
+    "calories": 320,
+    "protein_g": 4,
+    "fat_g": 15,
+    "carbs_g": 43
+  },
+  {
+    "food_name": "cola",
+    "description": "cola soft drink, medium serving",
+    "basis_quantity": 1,
+    "basis_unit": "piece",
+    "calories": 210,
+    "protein_g": 0,
+    "fat_g": 0,
+    "carbs_g": 58
+  }
+]

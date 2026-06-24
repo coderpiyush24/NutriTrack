@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: nutritrack-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: SECRET_KEY
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:////var/data/nutritrack.db
+      - key: CHROMA_PERSIST_PATH
+        value: /var/data/chroma_db
+      - key: ENVIRONMENT
+        value: production
+    # Render's free plan does not support persistent disks; SQLite/ChromaDB
+    # data will be wiped on every redeploy unless you upgrade to a plan that
+    # supports the disk below.
+    disk:
+      name: nutritrack-data
+      mountPath: /var/data
+      sizeGB: 1
