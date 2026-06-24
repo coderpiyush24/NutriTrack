@@ -5,21 +5,14 @@ services:
     dockerfilePath: ./Dockerfile
     plan: free
     healthCheckPath: /
+    # Free plan has no persistent disk: SQLite + ChromaDB live in the
+    # container's ephemeral filesystem and reset on every redeploy/restart.
+    # app/main.py re-runs USDA ingestion automatically on startup if the
+    # ChromaDB collection is empty, so this is self-healing for a demo.
     envVars:
       - key: OPENAI_API_KEY
         sync: false
       - key: SECRET_KEY
         sync: false
-      - key: DATABASE_URL
-        value: sqlite:////var/data/nutritrack.db
-      - key: CHROMA_PERSIST_PATH
-        value: /var/data/chroma_db
       - key: ENVIRONMENT
         value: production
-    # Render's free plan does not support persistent disks; SQLite/ChromaDB
-    # data will be wiped on every redeploy unless you upgrade to a plan that
-    # supports the disk below.
-    disk:
-      name: nutritrack-data
-      mountPath: /var/data
-      sizeGB: 1
