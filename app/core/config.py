@@ -13,7 +13,7 @@ class Settings:
     database_url: str = os.getenv("DATABASE_URL", "sqlite:///./nutritrack.db")
     chroma_persist_path: str = os.getenv("CHROMA_PERSIST_PATH", "./chroma_db")
     environment: str = os.getenv("ENVIRONMENT", "development")
-    embedding_model: str = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+    embedding_model: str = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
 
 
 @lru_cache

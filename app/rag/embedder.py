@@ -1,16 +1,10 @@
-from sentence_transformers import SentenceTransformer
+from openai import OpenAI
 
 from app.core.config import get_settings
 
-_model: SentenceTransformer | None = None
-
-
-def get_embedder() -> SentenceTransformer:
-    global _model
-    if _model is None:
-        _model = SentenceTransformer(get_settings().embedding_model)
-    return _model
-
 
 def embed_texts(texts: list[str]) -> list[list[float]]:
-    return get_embedder().encode(texts, normalize_embeddings=True).tolist()
+    settings = get_settings()
+    client = OpenAI(api_key=settings.openai_api_key)
+    response = client.embeddings.create(model=settings.embedding_model, input=texts)
+    return [item.embedding for item in response.data]

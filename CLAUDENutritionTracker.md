@@ -39,7 +39,7 @@ API response      → structured JSON + readable summary string
 | Agent orchestration | LangGraph (StateGraph) |
 | LLM | OpenAI API (`gpt-4o-mini`) |
 | Vector DB / RAG | ChromaDB (local persistent) |
-| Embeddings | `sentence-transformers/all-MiniLM-L6-v2` |
+| Embeddings | OpenAI `text-embedding-3-small` |
 | Source data | USDA FoodData Central (JSON export) |
 | Backend | FastAPI + Uvicorn |
 | Auth | JWT (python-jose) |
